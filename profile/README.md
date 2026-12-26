@@ -66,4 +66,4 @@ Our current engineering direction includes TypeScript, Next.js, PostgreSQL and c
 - Project builder: [Forge_dcreative](https://github.com/dbrandforge)
 - Business and partnership inquiries: [forgenition@gmail.com](mailto:forgenition@gmail.com)
 
-**Forgenition · A product by The BrandForge**
+**Forgenition · A product by Forge_dcreative.**
