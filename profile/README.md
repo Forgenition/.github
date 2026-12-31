@@ -48,14 +48,14 @@ We are also working toward provider-neutral intelligence orchestration, deeper f
 
 ## Build with us
 
-Forgenition is preparing for a future open-source release. We welcome interest from people who want to help shape practical, accessible AI products:
+Forgenition is in active development. We welcome interest from people who want to help shape practical, accessible AI products:
 
 - **Developers:** responsive web experiences, backend services, integrations, data and AI orchestration.
 - **Designers and product thinkers:** accessible interaction, typography, workflows, creative systems and product usability.
 - **Marketers and industry specialists:** domain knowledge, real business use cases, campaign patterns and outcome-focused feedback.
 - **Partners:** technology, tools, research, distribution and complementary services.
 
-Our current engineering direction includes TypeScript, Next.js, PostgreSQL and cloud-based infrastructure. The core repository remains private during development and release preparation. Source access, contribution guidelines and licensing details will be shared when the public project is ready.
+Our current engineering direction includes TypeScript, Next.js, PostgreSQL and cloud-based infrastructure. The core repository remains private. Collaboration and any future source-access arrangements will be communicated through official channels.
 
 **Our goal is to make business intelligence useful not just in conversation, but in the decisions and work that follow.**
 
@@ -64,6 +64,8 @@ Our current engineering direction includes TypeScript, Next.js, PostgreSQL and c
 - Official website: [forgenition.com](https://forgenition.com)
 - Organisation: [github.com/Forgenition](https://github.com/Forgenition)
 - Project builder: [Forge_dcreative](https://github.com/dbrandforge)
-- Business and partnership inquiries: [forgenition@gmail.com](mailto:forgenition@gmail.com)
+- Business and partnership inquiries: [hello@forgenition.com](mailto:hello@forgenition.com)
+
+**TIME TO IGNITE.**
 
 **Forgenition · A product by Forge_dcreative.**
